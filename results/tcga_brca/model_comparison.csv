@@ -1,0 +1,8 @@
+Model,Feature_Selection,Number_of_Genes,CV_Macro_F1
+PAM50-only SVM,48 PAM50 genes,48,0.872
+Balanced Logistic Regression,ANOVA,300,0.8708851200441625
+PAM50-only Logistic Regression,48 PAM50 genes,48,0.8651
+Balanced RBF-SVM,ANOVA,500,0.8649645455359961
+ANOVA + L1 Logistic Regression,ANOVA + L1,208,0.8539
+Balanced Random Forest,ANOVA,500,0.8453
+Balanced XGBoost,ANOVA,500,0.8389

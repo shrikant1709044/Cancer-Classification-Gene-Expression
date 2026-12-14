@@ -1,0 +1,5 @@
+Evaluation,Model,Features,Macro_F1,Additional_Info
+Repeated 5-fold CV (2 repeats),PAM50-only SVM,48,0.872,Reference baseline
+Repeated 5-fold CV (2 repeats),Balanced Logistic Regression,300,0.8708851200441625,ANOVA feature selection
+5-fold out-of-fold predictions,Balanced Logistic Regression,300,0.8754497511689264,Training samples only
+Held-out test set,Balanced RBF-SVM,500,0.8289118629908103,95% bootstrap CI: 0.7120-0.9116

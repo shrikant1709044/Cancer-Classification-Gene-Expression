@@ -1,0 +1,2 @@
+Model,Feature_Selection,Number_of_Genes,Test_Macro_F1,CI_Lower_95,CI_Upper_95,Bootstrap_Iterations
+Balanced RBF-SVM,ANOVA,500,0.8289118629908103,0.7120466756331373,0.9115695698233445,2000
