@@ -1,0 +1,5 @@
+Experiment,Method,Macro F1
+Best Classifier,SVM,1.0
+Final Test Evaluation,SVM,1.0
+Feature Selection,Variance-based (500 genes),1.0
+Dimensionality Reduction,PCA (20 components),1.0

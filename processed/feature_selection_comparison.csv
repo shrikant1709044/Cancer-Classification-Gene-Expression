@@ -1,0 +1,5 @@
+Method,Best Configuration,Mean Macro F1
+Variance Selection,500 genes,1.0
+PCA,20 components,1.0
+L1 Selection,Alpha = 0.01,0.9986726793159194
+ANOVA Selection,50 genes,0.9973
