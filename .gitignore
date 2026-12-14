@@ -1,0 +1,65 @@
+
+# ==============================
+# Python environment
+# ==============================
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==============================
+# Jupyter Notebook
+# ==============================
+.ipynb_checkpoints/
+
+# ==============================
+# IDE and editor files
+# ==============================
+.vscode/
+.idea/
+
+# ==============================
+# Operating system files
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Data files
+# ==============================
+# Raw datasets (large files)
+data/raw/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# ==============================
+# Model checkpoints and weights
+# ==============================
+*.pkl
+*.joblib
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# ==============================
+# Secrets and environment variables
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Python build files
+# ==============================
+build/
+dist/
+*.egg-info/
