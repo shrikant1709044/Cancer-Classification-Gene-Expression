@@ -331,25 +331,17 @@ Selection frequency shows consistency across folds; it does not establish biolog
 
 ```text
 Cancer-Classification-Gene-Expression/
-│
 ├── data/
-│   ├── raw/
-│   │   ├── TCGA-PANCAN-HiSeq-801x20531/
-│   │   └── tcga_brca/
-│   │       ├── HiSeqV2.gz
-│   │       └── BRCA_clinicalMatrix
-│   │
 │   └── processed/
-│       ├── Stage 1 output files
 │       └── tcga_brca/
-│
 ├── notebooks/
 │   ├── Stage_A.ipynb
 │   └── Stage_B.ipynb
-│
-└── results/
-    ├── figures/
-    └── tcga_brca/
+├── results/
+│   └── tcga_brca/
+├── .gitignore
+└── README.md
+
 ```
 
 ## Requirements
